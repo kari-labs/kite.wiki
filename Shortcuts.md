@@ -1,6 +1,9 @@
-<kbd>ctrl</kbd> for opening controls 
+<kbd>ctrl</kbd> for opening controls
+
 <kbd>shift</kbd> for shifting UI elements
+
 ~~tab+{LETTER} for navigating pages~~
+
 <kbd>ctrl+shift+{LETTER}</kbd> for navigating a page
 
 
