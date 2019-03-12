@@ -22,13 +22,13 @@ Steps:
 4) Click the **Done** button
 5) If your files do not appear, try refreshing the page.
 ## Moving a container to the trash
-1) Click the **trash** icon on the container you wish to delete
-2) In the dialog that has just appeared, click the yellow **Move to Trash** button
+1) Click the red <b style="color: #F56C6C;">trash</b> icon on the container you wish to delete
+2) In the dialog that has just appeared, click the yellow <b style="color: #E6A23C;">Move to Trash</b> button
 3) Wait for the container to finish loading
 4) You can now view this container on the trash page.
 ## Saying Goodbye, and deleting a container forever
-1) On either the trash or containers page, click the the red **trash** icon
+1) On either the trash or containers page, click the the red <b style="color: #F56C6C;">trash</b> icon
 2) When the dialog appears, type the name of the container into the input field.
-3) If you have typed in the name correctly, the red ** Delete Permanently ** button will be unlocked
-4) Click the red ** Delete Permanently ** button.
+3) If you have typed in the name correctly, the red <b style="color: #F56C6C;">Delete Permanently</b> button will be unlocked
+4) Click the red <b style="color: #F56C6C;">Delete Permanently</b> button.
 5) Wait for the container to disappear.
